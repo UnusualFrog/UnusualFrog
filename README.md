@@ -23,6 +23,7 @@
 **Taylor Insurance** - A Spring back end / NextJS frontend web app for managing the hypothetical insurance company Taylor Insurance. Includes a MariaDB database with full CRUD operations for insurance quotes and claims through a RESTful API.
 
 **Frontend Repository** - https://github.com/UnusualFrog/Taylor_Insurance_NextJS_Frontend
+
 **Backend Repository** - https://github.com/UnusualFrog/Taylor_Insurance_Spring_Backend
 
 ---
