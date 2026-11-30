@@ -35,6 +35,17 @@
 
 ---
 
+**RL-Network Simulator** - A network simulator which performs simulated packet routing across a multi-node network using Reinforcement Learning to reduce congestion and improve throughput compared to a standard Dijkstra algorithm approach.
+
+**Repository** https://github.com/UnusualFrog/FIT2CSV-Garmin-Data-Analyzer
+
+---
+**Garmin FIT2CSV** - A tool for aggregating and visualizing exercise data produced by Garmin Fitness Smart devices.
+
+**Repository** https://github.com/Dylan-M-afk/RL-Network-Simulator
+
+---
+
 **Voltorb Flip** - A recreation of the classic Pokemon mini-game using the Unity Engine and C#
 
 **Play Online** - https://unusualfrog.itch.io/volto 
@@ -42,12 +53,6 @@
 **Repository** https://github.com/UnusualFrog/VoltorbFlip-Unity
 
 ---
-
-**Pokemon Type Challenge** - An original puzzle game which challenges players to find and match the most effective type matchups as fast as possible. Built using Godot and GDscript.
-
-Play Online: https://unusualfrog.itch.io/pokepuzzle
-
-Repository: https://github.com/UnusualFrog/VoltorbFlip-Unity
 
 ---
 ### Proficient With:
