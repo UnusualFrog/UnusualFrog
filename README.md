@@ -42,7 +42,7 @@
 ---
 **Garmin FIT2CSV** - A tool for aggregating and visualizing exercise data produced by Garmin Fitness Smart devices.
 
-**Repository** https://github.com/Dylan-M-afk/RL-Network-Simulator
+**Repository** https://github.com/UnusualFrog/FIT2CSV-Garmin-Data-Analyzer
 
 ---
 
